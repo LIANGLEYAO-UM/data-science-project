@@ -22,3 +22,8 @@ The dataset (`age_salary_hours.csv`) is based on the American Community Survey (
 2. Install the required dependencies: `pip install -r requirements.txt`
 3. Ensure the `age_salary_hours.csv` dataset is in the same directory.
 4. Open `MC642881_Activity7.06.ipynb` in Jupyter Notebook and run all cells.
+
+## Repository Structure
+- `data/`: Contains the raw dataset.
+- `notebook/`: Contains the Jupyter Notebook for analysis.
+- `figures/`: Contains the generated visualizations.
